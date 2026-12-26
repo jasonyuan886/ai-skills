@@ -10,6 +10,7 @@
 | `b2b-cold-email` | 外贸B端冷邮件获客全流程（线索库/预热/批量发送/跟进） |
 | `social-media-matrix` | 社媒矩阵运营（LinkedIn/Telegram/X，GeeLark云手机ADB） |
 | `short-video-batch` | 短视频批量制作与多平台发布（Ken Burns/热点快速响应） |
+| `native-social-app-scheduling` | 手机端后台 App 原生定时发布（TikTok Studio / Meta Business Suite / YouTube App；排期与到点实发核验） |
 | `ai-pcb-generation` | AI PCB自动生成（Altium Designer逆向/OLE2格式/自动布局布线） |
 | `enterprise-email-setup` | 企业邮箱系统搭建（Zoho/DNS/DKIM/SMTP配置） |
 | `chinapal-ai-operations` | AI聚合平台运营（SEO/博主合作/流量获取） |
